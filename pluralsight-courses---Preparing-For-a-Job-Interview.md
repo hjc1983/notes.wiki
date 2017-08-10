@@ -44,7 +44,14 @@ Q: what are your strengths and weaknesses? Have a realistic view of yourself, bu
 more resources of C#, OO, SQL on the site
 some of the courses to learn eg Scott Allen c# fundamental, Steve Smith SOLID  Principles of OO Design, Dan Appleman Career and Survival Strategies for software developers
 
-Q: BigO - the algorithm that grows the most as we increase the size of the data we are operating on. \nFartest to slowest progression
+**SOLID:**
+* S stands for SRP (Single responsibility principle):- A class should take care of only one responsibility.
+* O stands for OCP (Open closed principle):- Extension should be preferred over modification.
+* L stands for LSP (Liskov substitution principle):- A parent class object should be able to refer child objects seamlessly during runtime polymorphism.
+* I stands for ISP (Interface segregation principle):- Client should not be forced to use a interface if it does not need it.
+* D stands for DIP (Dependency inversion principle) :- High level modules should not depend on low level modules but should depend on abstraction.
+
+* Q: BigO - the algorithm that grows the most as we increase the size of the data we are operating on. \nFartest to slowest progression
 
 Q: Stack vs Queue
 
