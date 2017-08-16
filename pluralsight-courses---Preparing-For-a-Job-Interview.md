@@ -53,7 +53,16 @@ some of the courses to learn eg Scott Allen c# fundamental, Steve Smith SOLID  P
 
 * Q: BigO - the algorithm that grows the most as we increase the size of the data we are operating on. \nFartest to slowest progression
 
-Q: Stack vs Queue
+** Q: Dependency Injection **
+here are the facts as I see them:
+
+* Dependency Injection is an important pattern for creating classes that are easier to unit test in isolation
+* Promotes loose coupling between classes and subsystems
+* Adds potential flexibility to a codebase for future changes
+* Can enable better code reuse
+* The implementation is simple and does *not* require a fancy DI tool
+
+**Q: Stack vs Queue**
 
 Q: Sorting, bubble sort, selection sort, merge sort and Quick sort
 how to get started with open source. contribute bug fixes, new feature, code review and follow the guidelines 
