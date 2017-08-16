@@ -72,6 +72,13 @@ here are the facts as I see them:
 * Can enable better code reuse
 * The implementation is simple and does *not* require a fancy DI tool
 
+**Q: There are a couple of different flavors of Dependency Injection** (via Martin Fowler + the Pico guys)
+
+* Constructor Injection – Attach the dependencies through a constructor function at object creation
+* Setter Injection – Attach the dependencies through setter properties
+* Interface Injection – This is an odd duck.  I’ve never used it or seen this used.  I suspect its usage is driven by * specific DI tools in the Java world.
+* Service Locator – Use a well known class that knows how to retrieve and create dependencies.  Not technically DI, but this is what most DI/IoC container tools really do.
+
 **Q: BigO**
  - the algorithm that grows the most as we increase the size of the data we are operating on. \nFartest to slowest progression
 
